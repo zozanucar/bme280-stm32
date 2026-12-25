@@ -1,0 +1,6 @@
+# Derleme ciktilari (CubeIDE yeniden uretir)
+Debug/
+Release/
+
+# CubeIDE calisma alani ayarlari
+.metadata/
